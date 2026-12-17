@@ -52,13 +52,15 @@
 <main>
   <div class="pill" aria-hidden="true"></div>
   <h1>Notchly Privacy Policy</h1>
-  <p class="meta">Notchly – Live Island Alerts · Developer: FH Store · Effective October 4, 2026</p>
+  <p class="meta">Notchly – Live Island Alerts · Developer: FH Store · Effective December 17, 2026</p>
 
   <div class="summary">
     <p><strong>In short:</strong> Notchly reads your notifications and some phone states only to show them
       on the island around your front camera. Everything is processed on your phone. The app has no internet
-      access, so it cannot send anything anywhere. It collects, stores and shares no personal data. The optional
-      Notchly Pro purchase is handled by Google Play.</p>
+      access, so it cannot send anything anywhere. It collects and shares no personal data. The few things it
+      keeps (such as your reminders, countdowns, step counts and, if you turn the feature on, deleted chat
+      messages) stay in its private storage on your phone. The optional Notchly Pro purchase is handled by
+      Google Play.</p>
   </div>
 
   <h2>What Notchly is</h2>
@@ -68,7 +70,8 @@
 
   <h2>Data the app accesses, and why</h2>
   <p>To work, Notchly needs to read some information on your phone. This information is used only on your
-    device, only while it is being shown, and it is never saved, uploaded or shared.</p>
+    device and is never uploaded or shared. Unless "What is stored" below says otherwise, it is used only
+    while it is being shown and is not saved.</p>
 
   <h3>Notifications (Notification access)</h3>
   <ul>
@@ -76,6 +79,27 @@
     <li>For music: the song title, artist, album art and playback position, and the playback controls.</li>
     <li>Used only to show the notification on the island, for the apps you choose in the app's settings, and to
       let you use its buttons (for example Reply, Pause or Decline) from the island.</li>
+    <li>Deleted messages (Notchly Pro, can be turned off): while a chat notification is showing, Notchly keeps
+      its messages in memory. If the sender deletes one, Notchly saves that one message (sender, text, app and
+      time) on your phone so you can still read it. See "What is stored".</li>
+    <li>Verification codes: a code found in a notification can be copied with one tap. It is not saved.</li>
+  </ul>
+
+  <h3>Notchly Voice (microphone, contacts, calendar)</h3>
+  <ul>
+    <li>The microphone is used only after you start Notchly Voice, while it shows that it is listening, or while
+      a voice recording you started is running. Your phone's own speech recognition turns your words into text;
+      Notchly receives only that text, carries out the command and keeps nothing.</li>
+    <li>Contacts are read only to find the person you name in a command such as "call Mom".</li>
+    <li>The calendar is read to show your upcoming events on the island (only if you turn this on), and written
+      only to add an event you ask Notchly Voice to add.</li>
+    <li>Calls: Notchly can place a call you ask for, and answer or end calls from the island's buttons.</li>
+  </ul>
+
+  <h3>Physical activity (step sensor)</h3>
+  <ul>
+    <li>If you allow it, Notchly reads your phone's step counter to show today's steps and the steps of a workout
+      on the island. Distance, calories and similar figures are estimates calculated on your phone.</li>
   </ul>
 
   <h3>Accessibility service</h3>
@@ -86,7 +110,10 @@
       aside while you are in that app.</li>
     <li>Notices which system windows are on screen (the lock screen, the control centre or a fullscreen app),
       so the island can react to unlocking, stay in place over the control centre and hide over fullscreen video.</li>
-    <li>It does not read the content of your screen or what you type, and it does not perform actions for you.</li>
+    <li>Notices when your phone's fingerprint prompt is on screen, so the island can show the fingerprint
+      animation.</li>
+    <li>It does not read what you type, it does not read the content of other apps beyond the above, and it does
+      not perform actions for you.</li>
   </ul>
 
   <h3>Phone and connection states</h3>
@@ -111,10 +138,16 @@
     <a href="https://policies.google.com/privacy">Google's privacy policy</a> and Google Play's terms.</p>
 
   <h2>What is stored</h2>
-  <p>Only your Notchly settings (such as the island's size and position and which apps are allowed) and whether
-    Notchly Pro is unlocked are saved,
-    in the app's private storage on your phone. They are not backed up to the cloud by the app. Uninstalling
-    Notchly deletes them.</p>
+  <p>Notchly saves the following in the app's private storage on your phone:</p>
+  <ul>
+    <li>Your Notchly settings (such as the island's size and position and which apps are allowed) and whether
+      Notchly Pro is unlocked.</li>
+    <li>The reminders, countdowns and favourite apps you create.</li>
+    <li>Today's and yesterday's step counts, if you allowed the step sensor.</li>
+    <li>Deleted messages, if that feature is on: only messages that were deleted, for up to 7 days (at most 200),
+      which you can delete at any time from the Deleted messages screen. Turning the feature off stops it.</li>
+  </ul>
+  <p>None of this is backed up to the cloud by the app or sent anywhere. Uninstalling Notchly deletes all of it.</p>
 
   <h2>What is collected or shared</h2>
   <p>Nothing. Notchly does not request internet access, and it contains no analytics, advertising, crash
@@ -130,6 +163,11 @@
     <li><strong>Run at startup</strong>: to bring the island back after the phone restarts, if you had it on.</li>
     <li><strong>Network state, Wi-Fi state and Bluetooth connect</strong>: to notice Wi-Fi, hotspot and Bluetooth
       device events. These permissions do not give internet access.</li>
+    <li><strong>Microphone, contacts, calendar, phone calls</strong>: for Notchly Voice, upcoming events and the
+      island's call buttons, as described above. Each is asked for only when you first use that feature.</li>
+    <li><strong>Physical activity</strong>: to read the step counter, as described above.</li>
+    <li><strong>Alarms and reminders</strong> and <strong>vibrate</strong>: so your reminders and countdowns go
+      off on time, with a sound or buzz.</li>
     <li><strong>Google Play billing</strong>: to buy Notchly Pro and check whether it is unlocked, through the
       Google Play app on your phone.</li>
   </ul>
